@@ -7,7 +7,6 @@ import type { PlaceData, Strings } from './PlaceList';
 // One place to swap the tile provider later.
 const TILE_URL = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const ATTRIBUTION = '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
-const CENTER: [number, number] = [41.3874, 2.1686];
 
 type PinState = 'none' | 'saved' | 'visited';
 const SYMBOL: Record<PinState, string> = { none: '•', saved: '★', visited: '✓' };
@@ -27,13 +26,16 @@ function iconFor(state: PinState) {
 }
 
 interface Props {
+  center: [number, number];
+  /** Open on the city itself; day-trip pins stay on the map, further out. */
+  focusCentre: boolean;
   places: PlaceData[];
   t: Strings;
   list: ListState;
   goTo: (id: string) => void;
 }
 
-export default function MapView({ places, t, list, goTo }: Props) {
+export default function MapView({ center, focusCentre, places, t, list, goTo }: Props) {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<L.Map | null>(null);
   const layer = useRef<L.LayerGroup | null>(null);
@@ -70,7 +72,7 @@ export default function MapView({ places, t, list, goTo }: Props) {
   // Create the map once.
   useEffect(() => {
     if (!el.current) return;
-    const m = L.map(el.current, { center: CENTER, zoom: 13, scrollWheelZoom: false });
+    const m = L.map(el.current, { center, zoom: 13, scrollWheelZoom: false });
     L.tileLayer(TILE_URL, { maxZoom: 19, attribution: ATTRIBUTION }).addTo(m);
     layer.current = L.layerGroup().addTo(m);
     map.current = m;
@@ -95,7 +97,9 @@ export default function MapView({ places, t, list, goTo }: Props) {
       mk.addTo(g);
       markers.current.set(p.id, mk);
     }
-    if (places.length) m.fitBounds(L.latLngBounds(places.map((p) => p.coords)), { padding: [40, 40], maxZoom: 15 });
+    const inTown = focusCentre ? places.filter((p) => p.area !== 'beyond') : places;
+    const fit = inTown.length ? inTown : places;
+    if (fit.length) m.fitBounds(L.latLngBounds(fit.map((p) => p.coords)), { padding: [40, 40], maxZoom: 15 });
   }, [places]);
 
   // Update pin state and any open popup in place when the list changes.

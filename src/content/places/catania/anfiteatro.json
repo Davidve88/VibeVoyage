@@ -1,0 +1,54 @@
+{
+  "name": "Roman Amphitheatre",
+  "query": "Anfiteatro Romano Piazza Stesicoro Catania",
+  "area": "etnea",
+  "themes": [
+    "roman",
+    "history"
+  ],
+  "cost": "mixed",
+  "time": "30–45 min",
+  "coords": [
+    37.507361,
+    15.085417
+  ],
+  "text": {
+    "en": "A lava-stone amphitheatre from the 2nd century, most of it still buried under the square and the houses around it. You can look down into it for free from Piazza Stesicoro, or buy a ticket and walk the underground passages.",
+    "de": "Ein Amphitheater aus Lavastein aus dem 2. Jahrhundert, das größtenteils noch unter dem Platz und den Häusern liegt. Von der Piazza Stesicoro kannst du kostenlos hineinschauen oder mit Ticket durch die unterirdischen Gänge gehen.",
+    "es": "Un anfiteatro de piedra de lava del siglo II, en su mayor parte todavía enterrado bajo la plaza y las casas. Puedes asomarte gratis desde la Piazza Stesicoro o comprar la entrada y recorrer los pasillos subterráneos."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://www.comune.catania.it/contents/2026/1/26/Catania-musei-orari-e-prezzi13.pdf",
+      "label": {
+        "en": "Hours and prices (PDF, Italian)",
+        "de": "Zeiten und Preise (PDF, Italienisch)",
+        "es": "Horarios y precios (PDF, italiano)"
+      }
+    }
+  ],
+  "photo": {
+    "file": "anfiteatro.jpg",
+    "author": "Triquetra",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catania_anfiteatro_romano2423.jpg"
+  },
+  "good": {
+    "en": [
+      "The view from street level is worth a stop even if you do not go in.",
+      "It closes earlier in winter than in summer.",
+      "Traffic around the square is heavy; use the crossings."
+    ],
+    "de": [
+      "Der Blick von der Straße lohnt sich, auch wenn du nicht hineingehst.",
+      "Im Winter schließt es früher als im Sommer.",
+      "Rund um den Platz ist viel Verkehr; nutze die Zebrastreifen."
+    ],
+    "es": [
+      "La vista desde la calle merece una parada aunque no entres.",
+      "En invierno cierra antes que en verano.",
+      "Hay mucho tráfico alrededor de la plaza; cruza por los pasos de peatones."
+    ]
+  }
+}

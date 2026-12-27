@@ -1,0 +1,44 @@
+{
+  "name": "Villa Bellini & Criptoportico",
+  "query": "Giardino Bellini Catania",
+  "area": "etnea",
+  "themes": [
+    "parks"
+  ],
+  "cost": "free",
+  "time": "1–1.5 h",
+  "coords": [
+    37.511028,
+    15.083389
+  ],
+  "text": {
+    "en": "Catania’s main public garden, named after the composer Vincenzo Bellini, with shaded paths and views towards Etna. Under it lies the Criptoportico, an 18th-century underground gallery that can be visited in small groups.",
+    "de": "Der wichtigste Stadtpark von Catania, benannt nach dem Komponisten Vincenzo Bellini, mit schattigen Wegen und Blick zum Ätna. Darunter liegt der Criptoportico, eine unterirdische Galerie aus dem 18. Jahrhundert, die in kleinen Gruppen besichtigt wird.",
+    "es": "El principal jardín público de Catania, con el nombre del compositor Vincenzo Bellini, con paseos a la sombra y vistas hacia el Etna. Debajo está el Criptoportico, una galería subterránea del siglo XVIII que se visita en grupos pequeños."
+  },
+  "tip": {
+    "en": "The Criptoportico opens on Saturday and Sunday mornings only, in groups of up to 15. Arrive early.",
+    "de": "Der Criptoportico öffnet nur samstags und sonntags am Vormittag, in Gruppen bis 15 Personen. Komm früh.",
+    "es": "El Criptoportico abre solo los sábados y domingos por la mañana, en grupos de hasta 15 personas. Llega temprano."
+  },
+  "photo": {
+    "file": "bellini.jpg",
+    "author": "Triquetra",
+    "license": "CC BY-SA 2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catania_Park1.jpg"
+  },
+  "good": {
+    "en": [
+      "A calm break after Via Etnea.",
+      "The garden has steps and slopes; the main paths are easy."
+    ],
+    "de": [
+      "Eine ruhige Pause nach der Via Etnea.",
+      "Im Park gibt es Treppen und Steigungen; die Hauptwege sind leicht zu gehen."
+    ],
+    "es": [
+      "Un descanso tranquilo después de la Via Etnea.",
+      "El jardín tiene escaleras y cuestas; los caminos principales son fáciles."
+    ]
+  }
+}

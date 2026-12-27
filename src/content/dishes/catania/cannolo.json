@@ -1,0 +1,31 @@
+{
+  "name": "Cannolo",
+  "kind": "sweet",
+  "order": 12,
+  "diet": "varies",
+  "text": {
+    "en": "A crisp fried tube filled with sweet sheep’s-milk ricotta, finished with candied fruit, chocolate or pistachio. Known all over Sicily and once a Carnival treat.",
+    "de": "Eine knusprig frittierte Teigrolle, gefüllt mit süßer Schafsricotta und verziert mit kandierten Früchten, Schokolade oder Pistazien. In ganz Sizilien bekannt, früher ein Karnevalsgebäck.",
+    "es": "Un tubo de masa frita y crujiente relleno de ricotta dulce de oveja, con fruta confitada, chocolate o pistacho. Conocido en toda Sicilia, antes era un dulce de Carnaval."
+  },
+  "good": {
+    "en": [
+      "Best when filled in front of you, so the shell stays crisp.",
+      "The shell is traditionally made with lard; ask if that matters to you."
+    ],
+    "de": [
+      "Am besten, wenn er vor deinen Augen gefüllt wird: So bleibt die Hülle knusprig.",
+      "Der Teig wird traditionell mit Schweineschmalz gemacht; frag nach, wenn dir das wichtig ist."
+    ],
+    "es": [
+      "Mejor si lo rellenan delante de ti: así la masa sigue crujiente.",
+      "La masa se hace tradicionalmente con manteca de cerdo; pregunta si te importa."
+    ]
+  },
+  "photo": {
+    "file": "cannolo.jpg",
+    "author": "Ensahequ",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cannoli_siciliani_al_Caff%C3%A8_Impero,_ad_Alcamo.jpg"
+  }
+}

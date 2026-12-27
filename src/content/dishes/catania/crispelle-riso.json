@@ -1,0 +1,31 @@
+{
+  "name": "Crispelle di riso",
+  "kind": "sweet",
+  "order": 16,
+  "diet": "none",
+  "text": {
+    "en": "Fried sticks of rice scented with orange and covered in honey. They are also called zeppole di riso.",
+    "de": "Frittierte Reisstäbchen mit Orangenduft, übergossen mit Honig. Man nennt sie auch Zeppole di riso.",
+    "es": "Bastoncitos de arroz fritos con aroma de naranja y bañados en miel. También se llaman zeppole di riso."
+  },
+  "good": {
+    "en": [
+      "Traditional for Saint Joseph’s Day, 19 March, though some places make them at other times.",
+      "Best warm, with plenty of napkins."
+    ],
+    "de": [
+      "Traditionell zum Josefstag am 19. März, mancherorts auch zu anderen Zeiten.",
+      "Am besten warm, mit vielen Servietten."
+    ],
+    "es": [
+      "Típicas de San José, el 19 de marzo, aunque en algunos sitios las hacen en otras fechas.",
+      "Mejor calientes y con muchas servilletas."
+    ]
+  },
+  "photo": {
+    "file": "crispelle-riso.jpg",
+    "author": "Recipetaster",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crispelle_di_Riso_-_St_Joseph%27s_Rice_fritters.jpg"
+  }
+}

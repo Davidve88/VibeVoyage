@@ -1,0 +1,49 @@
+{
+  "name": "Roman Theatre & Odeon",
+  "query": "Teatro Antico Catania Via Vittorio Emanuele II 266",
+  "area": "centro",
+  "themes": [
+    "roman",
+    "history"
+  ],
+  "cost": "paid",
+  "time": "1 h",
+  "coords": [
+    37.502778,
+    15.083611
+  ],
+  "text": {
+    "en": "A Roman theatre hidden inside a residential block, with a smaller Odeon next door. Houses grew up on and around the ancient seats, and you can still see how the two fit together.",
+    "de": "Ein römisches Theater, versteckt in einem Wohnblock, mit einem kleineren Odeon nebenan. Auf und um die antiken Sitzreihen wuchsen Häuser, und man sieht bis heute, wie beides ineinandergreift.",
+    "es": "Un teatro romano escondido en una manzana de viviendas, con un odeón más pequeño al lado. Sobre las gradas antiguas y a su alrededor crecieron casas, y todavía se ve cómo encaja todo."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://parchiarcheologici.regione.sicilia.it/catania-valle-aci/en/siti-archeologici/"
+    }
+  ],
+  "photo": {
+    "file": "teatro.jpg",
+    "author": "Luca Aless",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catania_-_Teatro_Romano_04.jpg"
+  },
+  "good": {
+    "en": [
+      "Entrance at Via Vittorio Emanuele II 266, easy to miss from the street.",
+      "The old steps are uneven; take your time.",
+      "A combined ticket with two Roman baths, including the Terme della Rotonda, was introduced in 2026."
+    ],
+    "de": [
+      "Der Eingang liegt in der Via Vittorio Emanuele II 266 und ist von der Straße leicht zu übersehen.",
+      "Die alten Stufen sind uneben; lass dir Zeit.",
+      "Seit 2026 gibt es ein Kombiticket mit zwei römischen Thermen, darunter die Terme della Rotonda."
+    ],
+    "es": [
+      "La entrada está en Via Vittorio Emanuele II 266 y es fácil pasarla de largo.",
+      "Los escalones antiguos son irregulares; ve con calma.",
+      "Desde 2026 hay una entrada combinada con dos termas romanas, entre ellas las Terme della Rotonda."
+    ]
+  }
+}

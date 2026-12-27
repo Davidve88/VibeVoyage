@@ -1,0 +1,50 @@
+{
+  "name": "Palazzo Biscari",
+  "area": "centro",
+  "themes": [
+    "baroque",
+    "art"
+  ],
+  "cost": "paid",
+  "time": "30–60 min",
+  "coords": [
+    37.502222,
+    15.090361
+  ],
+  "text": {
+    "en": "An 18th-century Baroque palace built by the Princes of Biscari and still a private home. Its ballroom is among the most richly decorated rooms in the city.",
+    "de": "Ein Barockpalast aus dem 18. Jahrhundert, erbaut von den Fürsten von Biscari und bis heute in Privatbesitz. Der Ballsaal gehört zu den am reichsten verzierten Räumen der Stadt.",
+    "es": "Un palacio barroco del siglo XVIII, construido por los príncipes de Biscari y todavía residencia privada. Su salón de baile es una de las salas más ricamente decoradas de la ciudad."
+  },
+  "tip": {
+    "en": "Treat this as a “maybe”: in 2026 the guided tours were reported as suspended for works. Contact the palace before you go.",
+    "de": "Betrachte das als „vielleicht“: 2026 wurden die Führungen Berichten zufolge wegen Bauarbeiten ausgesetzt. Frag vor dem Besuch beim Palast nach.",
+    "es": "Tómalo como un «quizás»: en 2026 se informó de que las visitas guiadas estaban suspendidas por obras. Contacta con el palacio antes de ir."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://www.palazzobiscari.it/en/guided-tours/"
+    }
+  ],
+  "photo": {
+    "file": "biscari.jpg",
+    "author": "DMarx22",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palazzo_Biscari,_Catania_2022.jpg"
+  },
+  "good": {
+    "en": [
+      "Tours are short, about 30 minutes, and mostly in the morning.",
+      "Even from outside, the carved stone windows are worth the walk."
+    ],
+    "de": [
+      "Die Führungen sind kurz, etwa 30 Minuten, und meist am Vormittag.",
+      "Auch von außen lohnen sich die reich gemeißelten Fenster."
+    ],
+    "es": [
+      "Las visitas son cortas, de unos 30 minutos, y casi siempre por la mañana.",
+      "Incluso desde fuera, las ventanas de piedra labrada merecen el paseo."
+    ]
+  }
+}

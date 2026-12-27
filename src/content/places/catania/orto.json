@@ -1,0 +1,48 @@
+{
+  "name": "Orto Botanico",
+  "query": "Orto Botanico Università di Catania",
+  "area": "etnea",
+  "themes": [
+    "parks"
+  ],
+  "cost": "mixed",
+  "time": "1 h",
+  "coords": [
+    37.515739,
+    15.083576
+  ],
+  "text": {
+    "en": "The University of Catania’s botanical garden, founded in 1858. A quiet walk among Mediterranean and tropical plants, with a notable collection of succulents.",
+    "de": "Der botanische Garten der Universität Catania, gegründet 1858. Ein ruhiger Spaziergang zwischen mediterranen und tropischen Pflanzen, mit einer schönen Sukkulentensammlung.",
+    "es": "El jardín botánico de la Universidad de Catania, fundado en 1858. Un paseo tranquilo entre plantas mediterráneas y tropicales, con una buena colección de suculentas."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://www.unict.it/en/node/12189"
+    }
+  ],
+  "photo": {
+    "file": "orto.jpg",
+    "author": "Esculapio",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orto_botanico_di_Catania_101145.jpg"
+  },
+  "good": {
+    "en": [
+      "Best on a weekday; it is likely to be closed on Sundays and public holidays.",
+      "Sources disagree on whether there is an entrance fee, so bring a little cash.",
+      "It is a short walk north of Villa Bellini."
+    ],
+    "de": [
+      "Am besten an einem Wochentag; sonntags und an Feiertagen ist er wahrscheinlich geschlossen.",
+      "Ob Eintritt verlangt wird, ist je nach Quelle verschieden; nimm etwas Bargeld mit.",
+      "Er liegt einen kurzen Spaziergang nördlich der Villa Bellini."
+    ],
+    "es": [
+      "Mejor entre semana; es probable que cierre los domingos y festivos.",
+      "Las fuentes no coinciden en si se paga entrada: lleva algo de efectivo.",
+      "Está a un corto paseo al norte de la Villa Bellini."
+    ]
+  }
+}

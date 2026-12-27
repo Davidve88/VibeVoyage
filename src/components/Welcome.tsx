@@ -1,25 +1,28 @@
 import { useEffect, useState } from 'preact/hooks';
 
-interface Props { h: string; b: string; noemiH: string; noemiB: string; sig: string; ok: string; close: string }
+interface Msg { h: string; b: string }
+interface Props extends Msg { city: string; dedications: Record<string, Msg>; sig: string; ok: string; close: string }
 
 export default function Welcome(p: Props) {
-  const [state, setState] = useState<'hidden' | 'generic' | 'noemi'>('hidden');
+  const [msg, setMsg] = useState<Msg | null>(null);
+  // Barcelona keeps the original key, so a dismissed card stays dismissed.
+  const key = p.city === 'barcelona' ? 'vv-welcome' : `vv-welcome-${p.city}`;
   useEffect(() => {
-    const noemi = new URLSearchParams(location.search).get('for') === 'noemi';
+    const who = new URLSearchParams(location.search).get('for') ?? '';
     let dismissed = false;
-    try { dismissed = localStorage.getItem('vv-welcome') === '1'; } catch {}
-    if (!dismissed) setState(noemi ? 'noemi' : 'generic');
+    try { dismissed = localStorage.getItem(key) === '1'; } catch {}
+    if (!dismissed) setMsg(Object.hasOwn(p.dedications, who) ? p.dedications[who] : { h: p.h, b: p.b });
   }, []);
-  if (state === 'hidden') return null;
+  if (!msg) return null;
   const close = () => {
-    setState('hidden');
-    try { localStorage.setItem('vv-welcome', '1'); } catch {}
+    setMsg(null);
+    try { localStorage.setItem(key, '1'); } catch {}
   };
   return (
     <section class="wel">
       <button type="button" class="x" aria-label={p.close} onClick={close}>×</button>
-      <h2>{state === 'noemi' ? p.noemiH : p.h}</h2>
-      <p>{state === 'noemi' ? p.noemiB : p.b}</p>
+      <h2>{msg.h}</h2>
+      <p>{msg.b}</p>
       <p class="sig">{p.sig}</p>
       <button type="button" onClick={close}>{p.ok}</button>
     </section>

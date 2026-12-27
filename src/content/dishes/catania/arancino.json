@@ -1,0 +1,28 @@
+{
+  "name": "Arancino",
+  "kind": "savoury",
+  "order": 2,
+  "diet": "varies",
+  "text": {
+    "en": "A crisp fried cone of rice with a filling at its heart. The classic one is “al ragù”, with meat sauce and peas. In Catania it is pointed, like a little Etna.",
+    "de": "Ein knusprig frittierter Reiskegel mit einer Füllung im Inneren. Der Klassiker ist „al ragù“, mit Fleischsauce und Erbsen. In Catania ist er spitz, wie ein kleiner Ätna.",
+    "es": "Un cono de arroz frito y crujiente con relleno en el centro. El clásico es «al ragù», con salsa de carne y guisantes. En Catania es puntiagudo, como un pequeño Etna."
+  },
+  "good": {
+    "en": [
+      "Say “arancino” here, with an o: in Palermo it is “arancina”.",
+      "Meat-free versions exist, such as “alla Norma” (aubergine) or spinach; ask what is inside.",
+      "Eat it hot, in your hand."
+    ],
+    "de": [
+      "Hier heißt es „arancino“ mit o; in Palermo sagt man „arancina“.",
+      "Es gibt Sorten ohne Fleisch, etwa „alla Norma“ (Aubergine) oder mit Spinat; frag nach der Füllung.",
+      "Heiß und aus der Hand essen."
+    ],
+    "es": [
+      "Aquí se dice «arancino», con o; en Palermo es «arancina».",
+      "Hay versiones sin carne, como «alla Norma» (berenjena) o de espinacas; pregunta qué lleva.",
+      "Se come caliente y con la mano."
+    ]
+  }
+}

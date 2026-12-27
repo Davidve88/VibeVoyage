@@ -1,0 +1,25 @@
+{
+  "name": "Raviola di ricotta",
+  "kind": "sweet",
+  "order": 15,
+  "diet": "varies",
+  "text": {
+    "en": "A half-moon of soft dough filled with sweet ricotta and rolled in sugar, either fried or baked. A favourite with morning coffee.",
+    "de": "Ein Halbmond aus weichem Teig, gefüllt mit süßer Ricotta und in Zucker gewälzt, frittiert oder gebacken. Beliebt zum Kaffee am Morgen.",
+    "es": "Una media luna de masa tierna rellena de ricotta dulce y rebozada en azúcar, frita o al horno. Una de las favoritas con el café de la mañana."
+  },
+  "good": {
+    "en": [
+      "Choose “al forno” (baked) for a lighter one, “fritta” for the full experience.",
+      "The dough is traditionally made with lard."
+    ],
+    "de": [
+      "„Al forno“ (gebacken) ist leichter, „fritta“ (frittiert) das volle Erlebnis.",
+      "Der Teig wird traditionell mit Schweineschmalz gemacht."
+    ],
+    "es": [
+      "Elige «al forno» (al horno) si la quieres más ligera, o «fritta» para la experiencia completa.",
+      "La masa se hace tradicionalmente con manteca de cerdo."
+    ]
+  }
+}

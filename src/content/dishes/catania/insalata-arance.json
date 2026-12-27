@@ -1,0 +1,31 @@
+{
+  "name": "Insalata di arance",
+  "kind": "savoury",
+  "order": 10,
+  "diet": "varies",
+  "text": {
+    "en": "A fresh winter salad of sliced oranges with olive oil, salt and onion or fennel, often with black olives. Red oranges grow in the countryside around Etna.",
+    "de": "Ein frischer Wintersalat aus Orangenscheiben mit Olivenöl, Salz und Zwiebel oder Fenchel, oft mit schwarzen Oliven. Blutorangen wachsen auf dem Land rund um den Ätna.",
+    "es": "Una ensalada fresca de invierno: naranja en rodajas con aceite de oliva, sal y cebolla o hinojo, a menudo con aceitunas negras. Las naranjas rojas crecen en los campos alrededor del Etna."
+  },
+  "good": {
+    "en": [
+      "A light side dish after fried food.",
+      "Some versions add anchovies or herring; ask if you want it without fish."
+    ],
+    "de": [
+      "Eine leichte Beilage nach Frittiertem.",
+      "Manche Varianten enthalten Sardellen oder Hering; frag nach, wenn du sie ohne Fisch möchtest."
+    ],
+    "es": [
+      "Un acompañamiento ligero después de los fritos.",
+      "Algunas versiones llevan anchoas o arenque; pregunta si la quieres sin pescado."
+    ]
+  },
+  "photo": {
+    "file": "insalata-arance.jpg",
+    "author": "FotoosVanRobin",
+    "license": "CC BY-SA 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sicilian_orange_salad-01.jpg"
+  }
+}

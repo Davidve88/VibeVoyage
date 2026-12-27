@@ -1,0 +1,41 @@
+{
+  "name": "Via Etnea",
+  "area": "etnea",
+  "themes": [
+    "walks"
+  ],
+  "cost": "free",
+  "time": "1 h",
+  "coords": [
+    37.505556,
+    15.086667
+  ],
+  "text": {
+    "en": "The main street of Catania, running from Piazza Duomo straight towards the volcano that gives it its name. Good for shops, cafés and, on a clear day, a view of Etna at the top of the street.",
+    "de": "Die Hauptstraße von Catania führt von der Piazza Duomo schnurgerade auf den Vulkan zu, nach dem sie benannt ist. Gut für Geschäfte, Cafés und an klaren Tagen für den Blick auf den Ätna am Ende der Straße.",
+    "es": "La calle principal de Catania, que va de la Piazza Duomo en línea recta hacia el volcán que le da nombre. Buena para tiendas, cafés y, en días claros, la vista del Etna al fondo de la calle."
+  },
+  "photo": {
+    "file": "etnea.jpg",
+    "author": "Luca Aless",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catania_-_Via_Etnea.jpg"
+  },
+  "good": {
+    "en": [
+      "Mornings often give the clearest view of Etna.",
+      "Walk it from Piazza Duomo to Villa Bellini, with the amphitheatre on the way.",
+      "Watch your pockets in the busiest stretches."
+    ],
+    "de": [
+      "Morgens ist der Blick auf den Ätna oft am klarsten.",
+      "Geh von der Piazza Duomo bis zur Villa Bellini; das Amphitheater liegt auf dem Weg.",
+      "Achte in den vollsten Abschnitten auf deine Taschen."
+    ],
+    "es": [
+      "Por la mañana el Etna suele verse más claro.",
+      "Recórrela desde la Piazza Duomo hasta la Villa Bellini, con el anfiteatro de camino.",
+      "Vigila los bolsillos en los tramos más concurridos."
+    ]
+  }
+}

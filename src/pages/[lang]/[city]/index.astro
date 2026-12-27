@@ -1,0 +1,108 @@
+---
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import App from '../../../components/App';
+import type { DishData } from '../../../components/DishList';
+import type { PlaceData } from '../../../components/PlaceList';
+import TextSize from '../../../components/TextSize';
+import Welcome from '../../../components/Welcome';
+import { nearbyFor } from '../../../lib/nearby';
+import { COSTS, DIETS, LANGS, type Lang } from '../../../data/taxonomy';
+import { CITIES, CITY_IDS, cityText, type City, type CityId } from '../../../data/cities';
+import { ui, langNames } from '../../../i18n/ui';
+
+export function getStaticPaths() {
+  return LANGS.flatMap((lang) => CITY_IDS.map((city) => ({ params: { lang, city } })));
+}
+
+const lang = Astro.params.lang as Lang;
+const cityId = Astro.params.city as CityId;
+const city: City = CITIES[cityId];
+const ct = cityText(cityId, lang);
+const t = { ...ui[lang], shareTitle: ct.shareTitle, foodH: ui[lang].foodH.replace('{city}', ct.name) };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+
+// Entry ids are "<city>/<place>"; pages, saved lists and share links use the short place id.
+const entries = (await getCollection('places', (e) => e.id.startsWith(`${cityId}/`)))
+  .map((e) => ({ id: e.id.slice(cityId.length + 1), data: e.data }));
+const spots = entries.map((e) => ({ id: e.id, coords: e.data.coords, steep: e.data.steep, near: e.data.near, notNearby: e.data.notNearby }));
+const nameOf = new Map(entries.map((e) => [e.id, e.data.name]));
+const imgs = import.meta.glob<{ default: ImageMetadata }>('../../../assets/{places,dishes}/*/*.jpg', { eager: true });
+// A photo that has not been downloaded yet is skipped, together with its credit.
+type Photo = { file: string; author: string; license: string; sourceUrl: string };
+const photoFor = async (dir: 'places' | 'dishes', p?: Photo) => {
+  const m = p && imgs[`../../../assets/${dir}/${cityId}/${p.file}`];
+  if (!m) return undefined;
+  const { src } = await getImage({ src: m.default, width: 800, format: 'webp' });
+  return { src, author: p.author, license: p.license, sourceUrl: p.sourceUrl };
+};
+const places: PlaceData[] = (await Promise.all(entries
+  .map(async (e) => ({
+    id: e.id,
+    name: e.data.name,
+    area: e.data.area,
+    themes: e.data.themes,
+    coords: e.data.coords,
+    text: e.data.text[lang],
+    tip: e.data.tip?.[lang],
+    how: e.data.how?.[lang],
+    good: e.data.good?.[lang],
+    nearby: nearbyFor(spots.find((s) => s.id === e.id)!, spots).map((n) => ({ ...n, name: nameOf.get(n.id)! })),
+    links: e.data.links.map((l) => ({ type: l.type, url: l.url, label: l.label?.[lang] })),
+    cost: COSTS[e.data.cost][lang],
+    time: e.data.time,
+    query: e.data.query ?? `${e.data.name} ${city.mapName}`,
+    photo: await photoFor('places', e.data.photo),
+  }))))
+  .sort((a, b) => a.name.localeCompare(b.name, lang));
+
+const dishes: DishData[] = await Promise.all((await getCollection('dishes', (e) => e.id.startsWith(`${cityId}/`)))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map(async ({ id, data }) => ({
+    id: id.slice(cityId.length + 1),
+    name: data.name,
+    kind: data.kind,
+    diet: DIETS[data.diet][lang],
+    text: data.text[lang],
+    good: data.good[lang],
+    photo: await photoFor('dishes', data.photo),
+  })));
+---
+
+<Layout lang={lang} title={ct.title} description={ct.tagline}>
+  <header class="top">
+    <div>
+      <h1><a class="home" href={`${base}/${lang}/`}>VibeVoyage</a> <mark class="hl">{ct.name}</mark></h1>
+      <p class="sub">{ct.tagline}</p>
+    </div>
+    <div class="ctrls">
+      <nav class="seg langs" aria-label={t.language}>
+        {LANGS.map((l) => (
+          <a href={`${base}/${l}/${cityId}/`} class={l === lang ? 'on' : ''} hreflang={l} lang={l} aria-current={l === lang ? 'page' : undefined}>
+            {langNames[l]}
+          </a>
+        ))}
+      </nav>
+      <TextSize client:load label={t.textSize} />
+    </div>
+  </header>
+  <nav class="seg cities" aria-label={t.city}>
+    {CITY_IDS.map((c) => (
+      <a href={`${base}/${lang}/${c}/`} class={c === cityId ? 'on' : ''} aria-current={c === cityId ? 'page' : undefined}>
+        {CITIES[c].name[lang]}
+      </a>
+    ))}
+  </nav>
+  <Welcome client:load city={cityId} h={ct.welcomeH} b={ct.welcomeB} dedications={ct.dedications} sig={t.sig} ok={t.gotIt} close={t.close} />
+  <App client:load lang={lang} city={cityId} map={{ center: city.center, focusCentre: city.focusCentre }} places={places} dishes={dishes} t={t} />
+  <footer>{t.footer}</footer>
+  <script is:inline>
+    // keep the current view (#map / #list) and the personal welcome (?for=) when switching language
+    document.querySelectorAll('nav.langs a').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (location.hash || location.search) { e.preventDefault(); location.href = a.getAttribute('href') + location.search + location.hash; }
+      });
+    });
+  </script>
+</Layout>

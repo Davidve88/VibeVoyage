@@ -1,0 +1,48 @@
+{
+  "name": "Aci Trezza & Aci Castello",
+  "query": "Aci Trezza Faraglioni dei Ciclopi",
+  "area": "beyond",
+  "themes": [
+    "daytrips",
+    "walks"
+  ],
+  "cost": "free",
+  "time": "3–4 h",
+  "coords": [
+    37.561546,
+    15.157492
+  ],
+  "text": {
+    "en": "A fishing village facing the Cyclops Islands, dark basalt stacks that legend says Polyphemus hurled at Ulysses. Walk the harbour, eat seafood by the water, and stop at neighbouring Aci Castello for its castle on the rock.",
+    "de": "Ein Fischerdorf gegenüber den Zyklopeninseln, dunklen Basaltfelsen, die der Sage nach Polyphem auf Odysseus schleuderte. Spaziere am Hafen, iss Fisch am Wasser und halte im Nachbarort Aci Castello wegen der Burg auf dem Felsen.",
+    "es": "Un pueblo de pescadores frente a las islas de los Cíclopes, rocas oscuras de basalto que, según la leyenda, Polifemo lanzó contra Ulises. Pasea por el puerto, come pescado junto al agua y para en la vecina Aci Castello por su castillo sobre la roca."
+  },
+  "how": {
+    "en": "City bus from Catania: line 434 runs from the Central Station along Via Etnea and Corso Italia to Aci Castello and Aci Trezza, every day of the week. There are fewer buses on Sundays and public holidays.",
+    "de": "Stadtbus ab Catania: Die Linie 434 fährt täglich vom Hauptbahnhof über Via Etnea und Corso Italia nach Aci Castello und Aci Trezza. An Sonn- und Feiertagen fahren weniger Busse.",
+    "es": "Autobús urbano desde Catania: la línea 434 va todos los días desde la Estación Central por Via Etnea y Corso Italia hasta Aci Castello y Aci Trezza. Los domingos y festivos hay menos autobuses."
+  },
+  "photo": {
+    "file": "acitrezza.jpg",
+    "author": "Wilson44691",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cyclopean_Isles_060413.JPG"
+  },
+  "good": {
+    "en": [
+      "The rocks are slippery when the sea is rough.",
+      "Lovely in the late afternoon light.",
+      "Check the last bus back before you sit down to dinner."
+    ],
+    "de": [
+      "Die Felsen sind bei rauer See rutschig.",
+      "Besonders schön im Licht des späten Nachmittags.",
+      "Sieh nach, wann der letzte Bus zurückfährt, bevor du dich zum Abendessen setzt."
+    ],
+    "es": [
+      "Las rocas resbalan cuando hay mala mar.",
+      "Preciosa con la luz del final de la tarde.",
+      "Mira a qué hora sale el último autobús antes de sentarte a cenar."
+    ]
+  }
+}

@@ -3,6 +3,7 @@ export interface Spot {
   coords: [number, number];
   steep?: boolean;
   near?: string[];
+  notNearby?: boolean;
 }
 
 export interface Nearby {
@@ -44,7 +45,7 @@ export function nearbyFor(self: Spot, all: Spot[]): Nearby[] {
     });
   }
   return all
-    .filter((s) => s.id !== self.id)
+    .filter((s) => s.id !== self.id && !s.notNearby)
     .map((s) => walk(self, s))
     .filter((n) => n.min <= MAX_MIN)
     .sort((a, b) => a.min - b.min)

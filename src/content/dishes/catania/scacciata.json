@@ -1,0 +1,28 @@
+{
+  "name": "Scacciata",
+  "kind": "savoury",
+  "order": 5,
+  "diet": "varies",
+  "text": {
+    "en": "A thin-crusted savoury pie, and the taste of Christmas in Catania. The classic filling is tuma, a fresh local cheese, with anchovies; others use broccoli or cauliflower, potatoes and sausage.",
+    "de": "Eine herzhafte, dünn ausgerollte gefüllte Teigpastete und der Geschmack von Weihnachten in Catania. Klassisch gefüllt mit Tuma, einem frischen Käse aus der Region, und Sardellen; andere mit Brokkoli oder Blumenkohl, Kartoffeln und Wurst.",
+    "es": "Una empanada salada de masa fina, el sabor de la Navidad en Catania. El relleno clásico es tuma, un queso fresco local, con anchoas; otros llevan brócoli o coliflor, patata y salchicha."
+  },
+  "good": {
+    "en": [
+      "Winter is its season: families make it for Christmas Eve and New Year’s Eve.",
+      "Good warm or cold.",
+      "Even vegetable versions often hide anchovies or sausage, so ask."
+    ],
+    "de": [
+      "Der Winter ist ihre Zeit: Familien backen sie für Heiligabend und Silvester.",
+      "Schmeckt warm und kalt.",
+      "Auch Gemüsevarianten enthalten oft Sardellen oder Wurst, also nachfragen."
+    ],
+    "es": [
+      "El invierno es su temporada: las familias la preparan para Nochebuena y Nochevieja.",
+      "Está buena caliente o fría.",
+      "Incluso las de verdura suelen llevar anchoas o salchicha: pregunta."
+    ]
+  }
+}

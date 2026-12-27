@@ -1,0 +1,31 @@
+{
+  "name": "Rame di Napoli",
+  "kind": "sweet",
+  "order": 17,
+  "diet": "none",
+  "text": {
+    "en": "Soft, spiced cocoa biscuits covered in dark chocolate, often with a sprinkle of pistachio. Despite the name (“copper of Naples”), they belong to Catania.",
+    "de": "Weiche, gewürzte Kakaokekse mit dunkler Schokolade, oft mit Pistazien bestreut. Trotz des Namens („Kupfer aus Neapel“) gehören sie zu Catania.",
+    "es": "Galletas blandas de cacao y especias cubiertas de chocolate negro, a menudo con pistacho por encima. A pesar del nombre («cobre de Nápoles»), son de Catania."
+  },
+  "good": {
+    "en": [
+      "Made for All Souls’ Day, 2 November, and easiest to find around then.",
+      "May contain nuts."
+    ],
+    "de": [
+      "Gebacken zu Allerseelen am 2. November; rund um diese Zeit findet man sie am leichtesten.",
+      "Können Nüsse enthalten."
+    ],
+    "es": [
+      "Se hacen para el Día de los Difuntos, el 2 de noviembre; por esas fechas es cuando más fácil es encontrarlas.",
+      "Pueden contener frutos secos."
+    ]
+  },
+  "photo": {
+    "file": "rame.jpg",
+    "author": "Auregann",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rame_di_Napoli_al_cioccolato_2.jpg"
+  }
+}

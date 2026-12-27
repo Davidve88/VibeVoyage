@@ -1,20 +1,28 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { THEMES, type Lang } from '../data/taxonomy';
-import { mergeSaved, parseIds, setKnownIds, useList } from '../lib/list-store';
+import { mergeSaved, initList, parseIds, useList } from '../lib/list-store';
+import DishList, { type DishData } from './DishList';
 import MyList from './MyList';
 import PlaceCards, { type PlaceData, type Strings } from './PlaceList';
 
-type View = 'places' | 'map' | 'list';
+type View = 'places' | 'map' | 'food' | 'list';
 
-interface Props { lang: Lang; places: PlaceData[]; t: Strings }
-
-function viewFromHash(): View {
-  const h = typeof location === 'undefined' ? '' : location.hash.replace('#', '');
-  return h === 'list' ? 'list' : h === 'map' ? 'map' : 'places';
+interface Props {
+  lang: Lang;
+  city: string;
+  map: { center: [number, number]; focusCentre?: boolean };
+  places: PlaceData[];
+  dishes: DishData[];
+  t: Strings;
 }
 
-export default function App({ lang, places, t }: Props) {
-  setKnownIds(places.map((p) => p.id)); // idempotent; must run before the list loads
+function viewFromHash(hasFood: boolean): View {
+  const h = typeof location === 'undefined' ? '' : location.hash.replace('#', '');
+  return h === 'list' ? 'list' : h === 'map' ? 'map' : h === 'food' && hasFood ? 'food' : 'places';
+}
+
+export default function App({ lang, city, map, places, dishes, t }: Props) {
+  initList(city, places.map((p) => p.id)); // idempotent; must run before the list loads
   const list = useList();
   const [view, setViewState] = useState<View>('places');
   const [theme, setTheme] = useState<string | null>(null);
@@ -37,8 +45,8 @@ export default function App({ lang, places, t }: Props) {
   };
 
   useEffect(() => {
-    setViewState(viewFromHash());
-    const onHash = () => setViewState(viewFromHash());
+    const onHash = () => setViewState(viewFromHash(dishes.length > 0));
+    onHash();
     addEventListener('hashchange', onHash);
     return () => removeEventListener('hashchange', onHash);
   }, []);
@@ -47,6 +55,11 @@ export default function App({ lang, places, t }: Props) {
     setViewState(v);
     history.replaceState(null, '', v === 'places' ? location.pathname + location.search : `#${v}`);
   };
+
+  const themes = useMemo(
+    () => Object.entries(THEMES).filter(([k]) => places.some((p) => p.themes.includes(k as keyof typeof THEMES))),
+    [places],
+  );
 
   const shown = useMemo(
     () => places.filter((p) => !theme || p.themes.includes(theme as keyof typeof THEMES)),
@@ -68,6 +81,7 @@ export default function App({ lang, places, t }: Props) {
   const views: [View, string][] = [
     ['places', t.viewPlaces],
     ['map', t.viewMap],
+    ...(dishes.length ? [['food', t.viewFood] as [View, string]] : []),
     ['list', `${t.viewList}${list.saved.length ? ` (${list.saved.length})` : ''}`],
   ];
 
@@ -89,13 +103,13 @@ export default function App({ lang, places, t }: Props) {
         </section>
       )}
 
-      {view !== 'list' && (
+      {(view === 'places' || view === 'map') && (
         <>
           <div class="filters">
             <div class="fgroup">
               <h2>{t.theme}</h2>
               <div class="chips">
-                {Object.entries(THEMES).map(([k, v]) => (
+                {themes.map(([k, v]) => (
                   <button type="button" class="chip" aria-pressed={theme === k} onClick={() => setTheme(theme === k ? null : k)}>
                     {v[lang]}
                   </button>
@@ -106,10 +120,11 @@ export default function App({ lang, places, t }: Props) {
           </div>
           <p class="count" aria-live="polite">{shown.length} {shown.length === 1 ? t.one : t.many}</p>
           {view === 'places' && <PlaceCards places={shown} lang={lang} t={t} list={list} goTo={goTo} />}
-          {view === 'map' && MapComp && <MapComp places={shown} t={t} list={list} goTo={goTo} />}
+          {view === 'map' && MapComp && <MapComp center={map.center} focusCentre={!!map.focusCentre && !theme} places={shown} t={t} list={list} goTo={goTo} />}
         </>
       )}
 
+      {view === 'food' && <DishList dishes={dishes} t={t} />}
       {view === 'list' && <MyList places={places} t={t} list={list} goTo={goTo} />}
     </>
   );

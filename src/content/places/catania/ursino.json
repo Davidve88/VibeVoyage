@@ -1,0 +1,43 @@
+{
+  "name": "Castello Ursino",
+  "area": "centro",
+  "themes": [
+    "history"
+  ],
+  "cost": "free",
+  "time": "20–30 min",
+  "coords": [
+    37.498969,
+    15.084386
+  ],
+  "text": {
+    "en": "A 13th-century fortress built for Emperor Frederick II, with thick walls and round towers. It once stood by the sea, until the lava of 1669 flowed around it and pushed the coastline away.",
+    "de": "Eine Festung aus dem 13. Jahrhundert, erbaut für Kaiser Friedrich II., mit dicken Mauern und runden Türmen. Sie stand einst am Meer, bis die Lava von 1669 sie umfloss und die Küste verschob.",
+    "es": "Una fortaleza del siglo XIII construida para el emperador Federico II, con muros gruesos y torres redondas. Estaba junto al mar hasta que la lava de 1669 la rodeó y alejó la costa."
+  },
+  "tip": {
+    "en": "The castle and its museum are closed for restoration (since February 2025), with reopening expected in 2027. For now, enjoy it from outside; part of the collection is shown at the nearby Pinacoteca Santa Chiara.",
+    "de": "Burg und Museum sind wegen Restaurierung geschlossen (seit Februar 2025); die Wiedereröffnung wird für 2027 erwartet. Genieße sie vorerst von außen; ein Teil der Sammlung ist in der nahen Pinacoteca Santa Chiara zu sehen.",
+    "es": "El castillo y su museo están cerrados por restauración (desde febrero de 2025) y se espera que reabran en 2027. De momento, disfrútalo desde fuera; parte de la colección se expone en la cercana Pinacoteca Santa Chiara."
+  },
+  "photo": {
+    "file": "ursino.jpg",
+    "author": "SilviaB08",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catania_-_Castello_Ursino_-_2023-09-03_01-36-18_001.jpg"
+  },
+  "good": {
+    "en": [
+      "Walk around the square to see the towers from every side.",
+      "It is an easy walk south of Piazza Duomo."
+    ],
+    "de": [
+      "Geh einmal um den Platz, um die Türme von allen Seiten zu sehen.",
+      "Von der Piazza Duomo ist es ein leichter Spaziergang nach Süden."
+    ],
+    "es": [
+      "Da la vuelta a la plaza para ver las torres por todos lados.",
+      "Es un paseo fácil al sur de la Piazza Duomo."
+    ]
+  }
+}
