@@ -1,0 +1,46 @@
+{
+  "name": "Street food & granita",
+  "query": "arancini granita centro storico Catania",
+  "area": "centro",
+  "themes": [
+    "food"
+  ],
+  "cost": "paid",
+  "time": "30–60 min",
+  "coords": [
+    37.5033,
+    15.0878
+  ],
+  "notNearby": true,
+  "text": {
+    "en": "Catania is a city to eat standing up: arancini, cipollina (a pastry with onion) and scacciata (a filled savoury pie). For breakfast, do as the locals do and have a granita with a warm brioche.",
+    "de": "Catania isst man am besten im Stehen: Arancini, Cipollina (Blätterteig mit Zwiebeln) und Scacciata (gefüllter herzhafter Kuchen). Zum Frühstück gibt es wie bei den Einheimischen Granita mit warmer Brioche.",
+    "es": "Catania es una ciudad para comer de pie: arancini, cipollina (un hojaldre con cebolla) y scacciata (una empanada salada rellena). Para desayunar, haz como la gente de aquí: granita con brioche caliente."
+  },
+  "photo": {
+    "file": "streetfood.jpg",
+    "author": "Gmelfi",
+    "license": "Public domain",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arancini_002.jpg"
+  },
+  "good": {
+    "en": [
+      "You will find plenty around La Pescheria and the centre; the pin marks the general area.",
+      "The Food view describes typical dishes one by one.",
+      "Classic granita flavours are almond, pistachio and lemon.",
+      "On 31 December and 1 January many places close or shorten their hours."
+    ],
+    "de": [
+      "Rund um La Pescheria und im Zentrum gibt es viel Auswahl; die Markierung zeigt nur die ungefähre Gegend.",
+      "In der Ansicht „Essen“ findest du die typischen Gerichte einzeln beschrieben.",
+      "Klassische Granita-Sorten sind Mandel, Pistazie und Zitrone.",
+      "Am 31. Dezember und 1. Januar schließen viele Lokale oder öffnen kürzer."
+    ],
+    "es": [
+      "Hay mucho donde elegir alrededor de La Pescheria y en el centro; el punto del mapa marca solo la zona.",
+      "En la vista «Comida» tienes los platos típicos descritos uno a uno.",
+      "Los sabores clásicos de granita son almendra, pistacho y limón.",
+      "El 31 de diciembre y el 1 de enero muchos sitios cierran o reducen el horario."
+    ]
+  }
+}

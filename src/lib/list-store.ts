@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'preact/hooks';
 
-const KEY = 'vv-list';
+// Each city keeps its own list. Barcelona keeps the original key so existing lists survive.
+const keyFor = (city: string) => (city === 'barcelona' ? 'vv-list' : `vv-list-${city}`);
+let key = keyFor('barcelona');
 
 export interface ListState {
   saved: string[];
@@ -26,13 +28,14 @@ function notify() {
 
 function persist() {
   try {
-    localStorage.setItem(KEY, JSON.stringify(state));
+    localStorage.setItem(key, JSON.stringify(state));
   } catch {}
   notify();
 }
 
-/** Call once with every valid place id so stale ids are dropped. */
-export function setKnownIds(ids: string[]) {
+/** Call once per page with the city and its valid place ids (stale ids are dropped). */
+export function initList(city: string, ids: string[]) {
+  key = keyFor(city);
   known = new Set(ids);
   state = sanitize(state);
 }
@@ -41,7 +44,7 @@ function load() {
   if (loaded) return;
   loaded = true;
   try {
-    const raw = localStorage.getItem(KEY);
+    const raw = localStorage.getItem(key);
     if (raw) state = sanitize(JSON.parse(raw));
   } catch {}
 }

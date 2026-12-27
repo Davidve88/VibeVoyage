@@ -1,0 +1,31 @@
+{
+  "name": "Cipollina",
+  "kind": "savoury",
+  "order": 3,
+  "diet": "meat",
+  "text": {
+    "en": "A folded parcel of flaky pastry filled with soft onion, tomato, cheese and ham. One of the great snacks of Catania’s “tavola calda”, the counter of hot savoury pastries.",
+    "de": "Ein gefaltetes Päckchen aus Blätterteig, gefüllt mit weichen Zwiebeln, Tomate, Käse und Schinken. Einer der großen Snacks der „tavola calda“, der Theke mit warmem, herzhaftem Gebäck.",
+    "es": "Un paquetito de hojaldre relleno de cebolla tierna, tomate, queso y jamón cocido. Uno de los grandes bocados de la «tavola calda», el mostrador de hojaldres y panes salados calientes."
+  },
+  "good": {
+    "en": [
+      "Locals eat it at any time, even for breakfast.",
+      "Ask for it warm (“calda”)."
+    ],
+    "de": [
+      "Einheimische essen sie zu jeder Tageszeit, sogar zum Frühstück.",
+      "Bestell sie warm („calda“)."
+    ],
+    "es": [
+      "La gente de aquí la come a cualquier hora, incluso para desayunar.",
+      "Pídela caliente («calda»)."
+    ]
+  },
+  "photo": {
+    "file": "cipollina.jpg",
+    "author": "Antonino Faro",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cipollina.jpg"
+  }
+}

@@ -5,6 +5,7 @@ import { toggleSaved, type ListState } from '../lib/list-store';
 export interface PlaceData {
   id: string;
   name: string;
+  area: string;
   themes: (keyof typeof THEMES)[];
   coords: [number, number];
   cost: string;

@@ -1,0 +1,25 @@
+{
+  "name": "Carne di cavallo",
+  "kind": "savoury",
+  "order": 8,
+  "diet": "meat",
+  "text": {
+    "en": "Horse meat, grilled over charcoal as steaks or as meatballs (polpette) and often served in bread. It is an old street-food tradition in Catania.",
+    "de": "Pferdefleisch, über Holzkohle gegrillt, als Steak oder Fleischbällchen (Polpette), oft im Brot serviert. Eine alte Streetfood-Tradition in Catania.",
+    "es": "Carne de caballo a la brasa, en filetes o en albóndigas (polpette), a menudo dentro de un pan. Es una vieja tradición callejera de Catania."
+  },
+  "good": {
+    "en": [
+      "If you prefer to avoid it, look for “cavallo” or “equina” on menus and signs.",
+      "It is usually seasoned with salmoriglio: oil, vinegar, garlic and parsley."
+    ],
+    "de": [
+      "Wer es vermeiden möchte, achtet auf „cavallo“ oder „equina“ auf Karten und Schildern.",
+      "Meist gewürzt mit Salmoriglio: Öl, Essig, Knoblauch und Petersilie."
+    ],
+    "es": [
+      "Si prefieres evitarla, busca las palabras «cavallo» o «equina» en cartas y carteles.",
+      "Suele aliñarse con salmoriglio: aceite, vinagre, ajo y perejil."
+    ]
+  }
+}

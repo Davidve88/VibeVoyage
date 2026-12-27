@@ -1,0 +1,49 @@
+{
+  "name": "Benedictine Monastery of San Nicolò l’Arena",
+  "query": "Monastero dei Benedettini Piazza Dante 32 Catania",
+  "area": "centro",
+  "themes": [
+    "baroque",
+    "history"
+  ],
+  "cost": "paid",
+  "time": "1.5 h",
+  "coords": [
+    37.504163,
+    15.080919
+  ],
+  "text": {
+    "en": "One of the largest Benedictine monasteries in Europe, a UNESCO World Heritage site and today part of the University of Catania. A guided tour takes you through the cloisters, the gardens laid out on lava and centuries of rebuilding.",
+    "de": "Eines der größten Benediktinerklöster Europas, UNESCO-Welterbe und heute Teil der Universität Catania. Eine Führung zeigt dir die Kreuzgänge, die auf Lava angelegten Gärten und Jahrhunderte des Wiederaufbaus.",
+    "es": "Uno de los monasterios benedictinos más grandes de Europa, Patrimonio de la Humanidad y hoy parte de la Universidad de Catania. La visita guiada recorre los claustros, los jardines sobre la lava y siglos de reconstrucciones."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://www.monasterodeibenedettini.it"
+    }
+  ],
+  "photo": {
+    "file": "benedettini.jpg",
+    "author": "Nicolò Arena",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prospetto_est_%2B_cupola.jpg"
+  },
+  "good": {
+    "en": [
+      "The full visit is by guided tour; book ahead and ask for the English times.",
+      "The entrance is on Piazza Dante.",
+      "Combine it with Via Crociferi, a short walk away."
+    ],
+    "de": [
+      "Den vollständigen Besuch gibt es nur mit Führung; buche vorab und frag nach den englischen Terminen.",
+      "Der Eingang liegt an der Piazza Dante.",
+      "Gut zu verbinden mit der Via Crociferi, nur einen kurzen Spaziergang entfernt."
+    ],
+    "es": [
+      "La visita completa es solo con guía; reserva antes y pregunta por los horarios en inglés.",
+      "La entrada está en la Piazza Dante.",
+      "Combínalo con la Via Crociferi, a un corto paseo."
+    ]
+  }
+}

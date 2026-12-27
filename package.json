@@ -7,6 +7,8 @@
   },
   "scripts": {
     "dev": "astro dev",
+    "photos": "node scripts/fetch-photos.mjs",
+    "prebuild": "node scripts/fetch-photos.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro"

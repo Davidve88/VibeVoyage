@@ -1,0 +1,25 @@
+{
+  "name": "Cartocciata",
+  "kind": "savoury",
+  "order": 4,
+  "diet": "varies",
+  "text": {
+    "en": "Like a small calzone, but with softer, thicker dough. The usual filling is tomato, mozzarella and ham, with many variations.",
+    "de": "Wie eine kleine Calzone, aber mit weicherem, dickerem Teig. Üblich ist eine Füllung aus Tomate, Mozzarella und Schinken, mit vielen Varianten.",
+    "es": "Como un calzone pequeño, pero con una masa más blanda y gruesa. El relleno habitual es tomate, mozzarella y jamón cocido, con muchas variantes."
+  },
+  "good": {
+    "en": [
+      "Easy to eat while walking.",
+      "Versions with aubergine or spinach are common; check that there is no ham."
+    ],
+    "de": [
+      "Lässt sich gut im Gehen essen.",
+      "Häufig gibt es sie mit Aubergine oder Spinat; frag, ob Schinken drin ist."
+    ],
+    "es": [
+      "Fácil de comer mientras paseas.",
+      "Es habitual encontrarla con berenjena o espinacas; pregunta si lleva jamón."
+    ]
+  }
+}

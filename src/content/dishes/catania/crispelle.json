@@ -1,0 +1,25 @@
+{
+  "name": "Crispelle",
+  "kind": "savoury",
+  "order": 6,
+  "diet": "varies",
+  "text": {
+    "en": "Light, very soft fritters of leavened dough with one of two fillings: ricotta or anchovy. You can tell them apart by shape: round for ricotta, long for anchovy.",
+    "de": "Leichte, sehr weiche Krapfen aus Hefeteig mit einer von zwei Füllungen: Ricotta oder Sardelle. Man erkennt sie an der Form: rund mit Ricotta, länglich mit Sardelle.",
+    "es": "Buñuelos ligeros y muy tiernos de masa fermentada, con uno de dos rellenos: ricotta o anchoa. Se distinguen por la forma: redondas las de ricotta, alargadas las de anchoa."
+  },
+  "good": {
+    "en": [
+      "Eat them straight from the fryer; they lose their charm when cold.",
+      "Do not confuse them with the sweet rice crispelle."
+    ],
+    "de": [
+      "Direkt aus der Fritteuse essen; kalt verlieren sie ihren Reiz.",
+      "Nicht mit den süßen Reis-Crispelle verwechseln."
+    ],
+    "es": [
+      "Cómelas recién fritas; frías pierden la gracia.",
+      "No las confundas con las crispelle dulces de arroz."
+    ]
+  }
+}

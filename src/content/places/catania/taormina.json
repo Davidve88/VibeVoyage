@@ -1,0 +1,54 @@
+{
+  "name": "Taormina",
+  "query": "Teatro Antico Taormina",
+  "area": "beyond",
+  "themes": [
+    "daytrips",
+    "history"
+  ],
+  "cost": "mixed",
+  "time": "6–8 h",
+  "coords": [
+    37.852453,
+    15.292124
+  ],
+  "text": {
+    "en": "A hilltop town high above the sea, famous for its ancient theatre, begun by the Greeks and rebuilt by the Romans, with Etna as a backdrop. Afterwards, stroll along Corso Umberto from gate to gate.",
+    "de": "Eine Stadt hoch über dem Meer, berühmt für ihr antikes Theater, von den Griechen begonnen und von den Römern umgebaut, mit dem Ätna als Kulisse. Danach bummelst du auf dem Corso Umberto von Tor zu Tor.",
+    "es": "Una ciudad en lo alto, sobre el mar, famosa por su teatro antiguo, iniciado por los griegos y reconstruido por los romanos, con el Etna de fondo. Después, pasea por el Corso Umberto de puerta a puerta."
+  },
+  "how": {
+    "en": "Train from Catania Centrale to Taormina-Giardini, about 40 minutes, then a bus or taxi up to the town. Direct buses from Catania take about 1 to 1.5 hours.",
+    "de": "Zug von Catania Centrale nach Taormina-Giardini, etwa 40 Minuten, dann mit Bus oder Taxi hinauf in die Stadt. Direktbusse ab Catania brauchen etwa 1 bis 1,5 Stunden.",
+    "es": "Tren de Catania Centrale a Taormina-Giardini, unos 40 minutos, y luego autobús o taxi hasta el centro. Los autobuses directos desde Catania tardan entre 1 y 1,5 horas."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://parchiarcheologici.regione.sicilia.it/naxos-taormina/"
+    }
+  ],
+  "photo": {
+    "file": "taormina.jpg",
+    "author": "Berthold Werner",
+    "license": "CC BY-SA 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taormina_BW_2012-10-05_16-23-05_stitch.jpg"
+  },
+  "good": {
+    "en": [
+      "In winter the theatre closes in the late afternoon and it gets dark early, so start in the morning.",
+      "The town is free; the theatre needs a ticket.",
+      "Trains are reduced on public holidays."
+    ],
+    "de": [
+      "Im Winter schließt das Theater am späten Nachmittag und es wird früh dunkel; starte also am Morgen.",
+      "Die Stadt ist kostenlos; für das Theater brauchst du ein Ticket.",
+      "An Feiertagen fahren weniger Züge."
+    ],
+    "es": [
+      "En invierno el teatro cierra a media tarde y anochece pronto, así que sal por la mañana.",
+      "Pasear por la ciudad es gratis; el teatro tiene entrada.",
+      "En festivos circulan menos trenes."
+    ]
+  }
+}

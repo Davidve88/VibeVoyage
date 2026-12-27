@@ -1,0 +1,31 @@
+{
+  "name": "Pasta alla Norma",
+  "kind": "savoury",
+  "order": 1,
+  "diet": "none",
+  "text": {
+    "en": "Catania’s signature dish: pasta with tomato sauce, fried aubergine, basil and a snowfall of grated salted ricotta. It is named after the opera “Norma” by Vincenzo Bellini, who was born in the city.",
+    "de": "Das Wahrzeichen der Küche von Catania: Pasta mit Tomatensauce, gebratenen Auberginen, Basilikum und viel geriebener, gesalzener Ricotta. Benannt nach der Oper „Norma“ von Vincenzo Bellini, der hier geboren wurde.",
+    "es": "El plato emblema de Catania: pasta con salsa de tomate, berenjena frita, albahaca y mucha ricotta salada rallada. Lleva el nombre de la ópera «Norma», de Vincenzo Bellini, nacido en la ciudad."
+  },
+  "good": {
+    "en": [
+      "A first course (primo) for lunch or dinner.",
+      "The cheese is ricotta salata: firm and salty, not the creamy kind."
+    ],
+    "de": [
+      "Ein erster Gang (primo) zum Mittag- oder Abendessen.",
+      "Der Käse ist Ricotta salata: fest und salzig, nicht cremig."
+    ],
+    "es": [
+      "Es un primer plato (primo), para comer o cenar.",
+      "El queso es ricotta salata: firme y salada, no la cremosa."
+    ]
+  },
+  "photo": {
+    "file": "norma.jpg",
+    "author": "8w9d",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pasta_alla_Norma_-_Wiki_Loves_Sicilia.jpg"
+  }
+}

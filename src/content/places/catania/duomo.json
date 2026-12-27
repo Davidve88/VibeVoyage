@@ -1,0 +1,43 @@
+{
+  "name": "Piazza Duomo & Cathedral of Sant’Agata",
+  "query": "Piazza del Duomo Catania",
+  "area": "centro",
+  "themes": [
+    "baroque",
+    "history"
+  ],
+  "cost": "free",
+  "time": "1 h",
+  "coords": [
+    37.5025,
+    15.0872
+  ],
+  "text": {
+    "en": "The heart of Catania, rebuilt in Baroque style after the 1693 earthquake. In the middle stands the lava-stone elephant known as Liotru, the symbol of the city, and beside it the cathedral dedicated to Saint Agatha, the patron saint.",
+    "de": "Das Herz von Catania, nach dem Erdbeben von 1693 im Barockstil wieder aufgebaut. In der Mitte steht der Elefant aus Lavastein, genannt Liotru, das Wahrzeichen der Stadt, und daneben die Kathedrale der Schutzpatronin, der heiligen Agatha.",
+    "es": "El corazón de Catania, reconstruido en estilo barroco tras el terremoto de 1693. En el centro está el elefante de piedra de lava, llamado Liotru, símbolo de la ciudad, y a su lado la catedral dedicada a santa Águeda, la patrona."
+  },
+  "photo": {
+    "file": "duomo.jpg",
+    "author": "Dariolp83",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piazza_Duomo,_Catania.jpg"
+  },
+  "good": {
+    "en": [
+      "Look for the contrast of black lava stone and white limestone on the façades.",
+      "The cathedral is free to enter; opening times change around services.",
+      "It gets crowded, so keep bags and pockets closed."
+    ],
+    "de": [
+      "Achte auf den Kontrast von schwarzem Lavastein und weißem Kalkstein an den Fassaden.",
+      "Der Eintritt in die Kathedrale ist frei; die Öffnungszeiten richten sich nach den Gottesdiensten.",
+      "Es wird oft voll, also halte Taschen geschlossen."
+    ],
+    "es": [
+      "Fíjate en el contraste entre la piedra negra de lava y la caliza blanca de las fachadas.",
+      "La entrada a la catedral es gratuita; el horario cambia según las misas.",
+      "Suele haber mucha gente, así que lleva bolsos y bolsillos cerrados."
+    ]
+  }
+}

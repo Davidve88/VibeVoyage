@@ -1,0 +1,43 @@
+{
+  "name": "Via Crociferi & San Benedetto",
+  "query": "Via Crociferi Catania",
+  "area": "centro",
+  "themes": [
+    "baroque",
+    "walks"
+  ],
+  "cost": "mixed",
+  "time": "1 h",
+  "coords": [
+    37.504972,
+    15.084833
+  ],
+  "text": {
+    "en": "A short street lined with Baroque churches and convents, all rebuilt after 1693. Walk under the arch of San Benedetto and, if it is open, step inside the church of the same name.",
+    "de": "Eine kurze Straße voller Barockkirchen und Klöster, alle nach 1693 neu gebaut. Geh unter dem Bogen von San Benedetto hindurch und wirf, wenn geöffnet ist, einen Blick in die gleichnamige Kirche.",
+    "es": "Una calle corta llena de iglesias y conventos barrocos, todos reconstruidos después de 1693. Pasa bajo el arco de San Benedetto y, si está abierta, entra en la iglesia del mismo nombre."
+  },
+  "photo": {
+    "file": "crociferi.jpg",
+    "author": "Mattia Luigi Nappi",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Via_Cruciferi_view_from_Chiesa_San_Giuliano_-_Catania.jpg"
+  },
+  "good": {
+    "en": [
+      "The street is free to walk; San Benedetto charges an entrance fee.",
+      "San Benedetto opens only on some days in winter, so check before you plan around it.",
+      "Late afternoon is a lovely time for the façades."
+    ],
+    "de": [
+      "Der Spaziergang ist kostenlos; San Benedetto kostet Eintritt.",
+      "San Benedetto öffnet im Winter nur an einzelnen Tagen, prüfe das also vorher.",
+      "Am späten Nachmittag sind die Fassaden besonders schön."
+    ],
+    "es": [
+      "Pasear por la calle es gratis; San Benedetto cobra entrada.",
+      "En invierno San Benedetto solo abre algunos días: compruébalo antes.",
+      "El final de la tarde es un momento precioso para ver las fachadas."
+    ]
+  }
+}

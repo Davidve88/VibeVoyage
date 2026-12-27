@@ -1,0 +1,34 @@
+{
+  "name": "Granita con brioche",
+  "kind": "sweet",
+  "order": 11,
+  "diet": "none",
+  "text": {
+    "en": "Not quite ice cream, not quite sorbet: a semi-frozen mix of water, sugar and fruit, nuts or coffee, creamy in the Catania style. It comes with a soft brioche “col tuppo”, with a little bun on top.",
+    "de": "Weder Eis noch Sorbet: eine halb gefrorene Mischung aus Wasser, Zucker und Früchten, Nüssen oder Kaffee, in Catania besonders cremig. Dazu gibt es eine weiche Brioche „col tuppo“, mit kleinem Knopf obendrauf.",
+    "es": "Ni helado ni sorbete: una mezcla semihelada de agua, azúcar y fruta, frutos secos o café, cremosa al estilo de Catania. Se acompaña de un brioche tierno «col tuppo», con su moñito encima."
+  },
+  "good": {
+    "en": [
+      "A breakfast classic: tear off the top of the brioche and dip it.",
+      "Try almond, pistachio, lemon or coffee; you can usually mix two flavours.",
+      "Almond and pistachio contain nuts."
+    ],
+    "de": [
+      "Ein Klassiker zum Frühstück: den Knopf der Brioche abreißen und eintunken.",
+      "Probiere Mandel, Pistazie, Zitrone oder Kaffee; meist kann man zwei Sorten mischen.",
+      "Mandel und Pistazie enthalten Nüsse."
+    ],
+    "es": [
+      "Un clásico del desayuno: arranca el moñito del brioche y mójalo.",
+      "Prueba almendra, pistacho, limón o café; normalmente puedes mezclar dos sabores.",
+      "La de almendra y la de pistacho contienen frutos secos."
+    ]
+  },
+  "photo": {
+    "file": "granita.jpg",
+    "author": "Adriao",
+    "license": "CC BY 3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tris_di_granite.JPG"
+  }
+}

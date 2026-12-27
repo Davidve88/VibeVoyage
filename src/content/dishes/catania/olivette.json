@@ -1,0 +1,34 @@
+{
+  "name": "Olivette di Sant’Agata",
+  "kind": "sweet",
+  "order": 14,
+  "diet": "none",
+  "text": {
+    "en": "Soft almond-paste sweets shaped and coloured like green olives and rolled in sugar. They recall an olive tree from the legend of Saint Agatha.",
+    "de": "Weiches Mandelkonfekt, geformt und gefärbt wie grüne Oliven und in Zucker gewälzt. Es erinnert an einen Olivenbaum aus der Legende der heiligen Agatha.",
+    "es": "Dulces blandos de pasta de almendra con forma y color de aceituna verde, rebozados en azúcar. Recuerdan un olivo de la leyenda de santa Águeda."
+  },
+  "good": {
+    "en": [
+      "Mainly a January and February sweet.",
+      "They keep well, so they make a good small gift.",
+      "Contain almonds."
+    ],
+    "de": [
+      "Vor allem im Januar und Februar zu finden.",
+      "Sie halten sich gut und sind ein schönes kleines Mitbringsel.",
+      "Enthalten Mandeln."
+    ],
+    "es": [
+      "Sobre todo en enero y febrero.",
+      "Se conservan bien: son un buen detalle para regalar.",
+      "Contienen almendra."
+    ]
+  },
+  "photo": {
+    "file": "olivette.jpg",
+    "author": "Auregann",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olivette_di_S._Agata_1.jpg"
+  }
+}

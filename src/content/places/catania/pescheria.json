@@ -1,0 +1,43 @@
+{
+  "name": "La Pescheria",
+  "query": "La Pescheria mercato del pesce Catania",
+  "area": "centro",
+  "themes": [
+    "food",
+    "walks"
+  ],
+  "cost": "free",
+  "time": "1 h",
+  "coords": [
+    37.5019,
+    15.0866
+  ],
+  "text": {
+    "en": "The historic open-air fish market just behind Piazza Duomo. Come for the noise, the colours and the stalls, then try raw seafood, fried fish or arancini nearby.",
+    "de": "Der historische Fischmarkt unter freiem Himmel, direkt hinter der Piazza Duomo. Komm wegen der Rufe, der Farben und der Stände und probiere danach in der Nähe rohe Meeresfrüchte, frittierten Fisch oder Arancini.",
+    "es": "El histórico mercado de pescado al aire libre, justo detrás de la Piazza Duomo. Ven por el bullicio, los colores y los puestos, y prueba después marisco crudo, pescado frito o arancini por la zona."
+  },
+  "photo": {
+    "file": "pescheria.jpg",
+    "author": "Effems",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pescheria_(Catania)_08_11_2025_08.jpg"
+  },
+  "good": {
+    "en": [
+      "Go in the morning, when the market is in full swing.",
+      "The ground is wet and slippery, so wear closed shoes.",
+      "Lanes are narrow and crowded; keep valuables close."
+    ],
+    "de": [
+      "Geh am Vormittag hin, dann ist am meisten los.",
+      "Der Boden ist nass und rutschig, trage also geschlossene Schuhe.",
+      "Die Gassen sind eng und voll; halte Wertsachen nah bei dir."
+    ],
+    "es": [
+      "Ve por la mañana, cuando el mercado está en plena actividad.",
+      "El suelo está mojado y resbala: lleva calzado cerrado.",
+      "Los pasillos son estrechos y hay mucha gente; ten tus cosas cerca."
+    ]
+  }
+}

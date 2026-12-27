@@ -1,0 +1,31 @@
+{
+  "name": "Caponata",
+  "kind": "savoury",
+  "order": 9,
+  "diet": "none",
+  "text": {
+    "en": "Fried aubergine stewed with celery, tomato, olives and capers in a sweet-and-sour sauce. It is found all over Sicily, and every family has its own version.",
+    "de": "Gebratene Auberginen mit Sellerie, Tomate, Oliven und Kapern in süß-saurer Sauce geschmort. Man findet sie in ganz Sizilien, und jede Familie hat ihr eigenes Rezept.",
+    "es": "Berenjena frita guisada con apio, tomate, aceitunas y alcaparras en salsa agridulce. Se encuentra en toda Sicilia y cada familia tiene su versión."
+  },
+  "good": {
+    "en": [
+      "Served at room temperature, as a starter or side dish.",
+      "Sometimes topped with almonds or pine nuts."
+    ],
+    "de": [
+      "Wird bei Zimmertemperatur als Vorspeise oder Beilage serviert.",
+      "Manchmal mit Mandeln oder Pinienkernen bestreut."
+    ],
+    "es": [
+      "Se sirve a temperatura ambiente, como entrante o guarnición.",
+      "A veces lleva almendras o piñones por encima."
+    ]
+  },
+  "photo": {
+    "file": "caponata.jpg",
+    "author": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caponata.jpg"
+  }
+}

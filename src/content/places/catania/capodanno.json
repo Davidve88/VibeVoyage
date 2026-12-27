@@ -1,0 +1,57 @@
+{
+  "name": "New Year’s Eve in Piazza Duomo",
+  "query": "Piazza del Duomo Catania",
+  "area": "centro",
+  "themes": [
+    "walks"
+  ],
+  "cost": "free",
+  "time": "2–4 h",
+  "coords": [
+    37.5028,
+    15.0868
+  ],
+  "notNearby": true,
+  "near": [
+    "duomo",
+    "etnea"
+  ],
+  "text": {
+    "en": "Catania says goodbye to 2026 with “Emozioni”, a free open-air concert in Piazza Duomo with DJ Angemi, Asco’s Symphony of Chaos and saxophonist Jimmy Sax.",
+    "de": "Catania verabschiedet 2026 mit „Emozioni“, einem kostenlosen Open-Air-Konzert auf der Piazza Duomo mit DJ Angemi, Ascos Symphony of Chaos und dem Saxofonisten Jimmy Sax.",
+    "es": "Catania despide 2026 con «Emozioni», un concierto gratuito al aire libre en la Piazza Duomo con DJ Angemi, Symphony of Chaos de Asco y el saxofonista Jimmy Sax."
+  },
+  "tip": {
+    "en": "31 December 2026, from 21:00. The evening before, 30 December, there is a free “Boomer” DJ set in the same square.",
+    "de": "31. Dezember 2026, ab 21:00 Uhr. Am Vortag, dem 30. Dezember, gibt es auf demselben Platz ein kostenloses „Boomer“-DJ-Set.",
+    "es": "31 de diciembre de 2026, desde las 21:00. El día anterior, 30 de diciembre, hay una sesión de DJ «Boomer» gratuita en la misma plaza."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://ilfattodicatania.it/2026/12/catania-capodanno-elettronico-in-piazza-duomo-jimmy-sax-angemi-e-asco-verso-il-2027.html",
+      "label": {
+        "en": "Programme (Italian)",
+        "de": "Programm (Italienisch)",
+        "es": "Programa (italiano)"
+      }
+    }
+  ],
+  "good": {
+    "en": [
+      "Arrive early; the square fills up and nearby streets close to traffic.",
+      "Keep valuables in front pockets.",
+      "Taxis are scarce after midnight, so plan to walk back."
+    ],
+    "de": [
+      "Komm früh; der Platz füllt sich und umliegende Straßen werden gesperrt.",
+      "Trage Wertsachen in den vorderen Taschen.",
+      "Nach Mitternacht sind Taxis knapp; plane den Rückweg zu Fuß."
+    ],
+    "es": [
+      "Llega temprano; la plaza se llena y se cortan las calles cercanas.",
+      "Lleva lo de valor en los bolsillos delanteros.",
+      "Después de medianoche hay pocos taxis: cuenta con volver a pie."
+    ]
+  }
+}

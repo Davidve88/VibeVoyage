@@ -1,0 +1,45 @@
+{
+  "name": "Terme della Rotonda",
+  "area": "centro",
+  "themes": [
+    "roman",
+    "history"
+  ],
+  "cost": "paid",
+  "time": "30–45 min",
+  "coords": [
+    37.504056,
+    15.08275
+  ],
+  "text": {
+    "en": "Roman baths that were later turned into a church. The round domed hall gives the place its name, and the ruins around it show how the baths were laid out.",
+    "de": "Römische Thermen, die später zu einer Kirche wurden. Der runde Kuppelsaal gibt dem Ort seinen Namen, und die Ruinen ringsum zeigen, wie die Bäder angelegt waren.",
+    "es": "Unas termas romanas convertidas más tarde en iglesia. La sala redonda con cúpula da nombre al lugar, y las ruinas de alrededor muestran cómo estaban organizados los baños."
+  },
+  "links": [
+    {
+      "type": "web",
+      "url": "https://parchiarcheologici.regione.sicilia.it/catania-valle-aci/en/siti-archeologici/"
+    }
+  ],
+  "photo": {
+    "file": "rotonda.jpg",
+    "author": "Effems",
+    "license": "CC0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santa_Maria_della_Rotonda_(Catania)_10_11_2026_02.jpg"
+  },
+  "good": {
+    "en": [
+      "A small site: combine it with the Roman Theatre, a few minutes away.",
+      "Check opening times first, as they include a midday break."
+    ],
+    "de": [
+      "Eine kleine Anlage: gut mit dem römischen Theater zu verbinden, nur wenige Minuten entfernt.",
+      "Prüfe vorher die Öffnungszeiten, denn mittags wird geschlossen."
+    ],
+    "es": [
+      "Es un sitio pequeño: combínalo con el teatro romano, a pocos minutos.",
+      "Consulta antes el horario, porque cierra a mediodía."
+    ]
+  }
+}

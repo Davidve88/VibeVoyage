@@ -1,0 +1,68 @@
+{
+  "name": "Mount Etna",
+  "query": "Funivia dell’Etna Rifugio Sapienza",
+  "area": "beyond",
+  "themes": [
+    "daytrips",
+    "parks"
+  ],
+  "cost": "transport",
+  "time": "6–8 h",
+  "coords": [
+    37.70058,
+    14.99836
+  ],
+  "text": {
+    "en": "Europe’s highest active volcano and one of the most active in the world. From Rifugio Sapienza, on the south side, a cable car climbs to 2,500 m among craters, black lava and, in winter, snow.",
+    "de": "Der höchste aktive Vulkan Europas und einer der aktivsten der Welt. Vom Rifugio Sapienza auf der Südseite fährt eine Seilbahn auf 2.500 m, zwischen Kratern, schwarzer Lava und im Winter Schnee.",
+    "es": "El volcán activo más alto de Europa y uno de los más activos del mundo. Desde el Rifugio Sapienza, en la cara sur, un teleférico sube a 2.500 m entre cráteres, lava negra y, en invierno, nieve."
+  },
+  "how": {
+    "en": "One AST bus a day leaves Catania in the morning (around 8:15) for Rifugio Sapienza and returns in the afternoon (around 16:30). Confirm the times the day before. Otherwise go by guided tour or rental car.",
+    "de": "Ein AST-Bus pro Tag fährt morgens (gegen 8:15 Uhr) von Catania zum Rifugio Sapienza und nachmittags (gegen 16:30 Uhr) zurück. Prüfe die Zeiten am Vortag. Alternativ mit geführter Tour oder Mietwagen.",
+    "es": "Un autobús de AST al día sale de Catania por la mañana (hacia las 8:15) al Rifugio Sapienza y vuelve por la tarde (hacia las 16:30). Confirma los horarios el día antes. Si no, ve en excursión guiada o en coche de alquiler."
+  },
+  "tip": {
+    "en": "Wind or volcanic activity can stop the cable car or limit how high you may go. Check on the morning itself. The summit area is only allowed with an authorised guide.",
+    "de": "Wind oder vulkanische Aktivität können die Seilbahn stoppen oder die erlaubte Höhe begrenzen. Prüfe das am selben Morgen. Der Gipfelbereich ist nur mit autorisiertem Führer erlaubt.",
+    "es": "El viento o la actividad volcánica pueden parar el teleférico o limitar la altura permitida. Compruébalo esa misma mañana. A la zona de la cumbre solo se puede ir con un guía autorizado."
+  },
+  "links": [
+    {
+      "type": "tix",
+      "url": "https://www.funiviaetna.com/"
+    },
+    {
+      "type": "web",
+      "url": "https://www.funiviaetna.com/webcam/",
+      "label": {
+        "en": "Webcam",
+        "de": "Webcam",
+        "es": "Webcam"
+      }
+    }
+  ],
+  "photo": {
+    "file": "etna.jpg",
+    "author": "Richard Allaway",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mount_Etna_-_looking_down_upon_Rifugio_Sapienza_and_Nicolosi_Nord.jpg"
+  },
+  "good": {
+    "en": [
+      "It is far colder and windier than in Catania: warm layers, hat, gloves and sturdy shoes.",
+      "The Silvestri craters next to Rifugio Sapienza can be seen without the cable car.",
+      "Look at the live webcam before you set off."
+    ],
+    "de": [
+      "Es ist viel kälter und windiger als in Catania: warme Schichten, Mütze, Handschuhe und feste Schuhe.",
+      "Die Silvestri-Krater neben dem Rifugio Sapienza sind auch ohne Seilbahn zu erreichen.",
+      "Schau vor der Abfahrt auf die Live-Webcam."
+    ],
+    "es": [
+      "Hace mucho más frío y viento que en Catania: capas de abrigo, gorro, guantes y buen calzado.",
+      "Los cráteres Silvestri, junto al Rifugio Sapienza, se pueden ver sin subir al teleférico.",
+      "Mira la webcam en directo antes de salir."
+    ]
+  }
+}

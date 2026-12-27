@@ -1,0 +1,25 @@
+{
+  "name": "Pasta con i masculini",
+  "kind": "savoury",
+  "order": 7,
+  "diet": "fish",
+  "text": {
+    "en": "Pasta with masculini, the small anchovies of the Gulf of Catania, cooked with tomato, onion and wild fennel and finished with toasted breadcrumbs. Some cooks add pine nuts, raisins or peas.",
+    "de": "Pasta mit Masculini, den kleinen Sardellen aus dem Golf von Catania, mit Tomate, Zwiebel und wildem Fenchel gekocht und mit gerösteten Semmelbröseln bestreut. Manche geben Pinienkerne, Rosinen oder Erbsen dazu.",
+    "es": "Pasta con masculini, los pequeños boquerones del golfo de Catania, cocinados con tomate, cebolla e hinojo silvestre y terminados con pan rallado tostado. Hay quien añade piñones, pasas o guisantes."
+  },
+  "good": {
+    "en": [
+      "“Masculini da magghia”, caught with a traditional net, are recognised by Slow Food.",
+      "You will also find the anchovies on their own, marinated or fried."
+    ],
+    "de": [
+      "„Masculini da magghia“, mit einem traditionellen Netz gefangen, sind von Slow Food anerkannt.",
+      "Die Sardellen gibt es auch einzeln, mariniert oder frittiert."
+    ],
+    "es": [
+      "Los «masculini da magghia», pescados con una red tradicional, están reconocidos por Slow Food.",
+      "También se sirven solos, marinados o fritos."
+    ]
+  }
+}

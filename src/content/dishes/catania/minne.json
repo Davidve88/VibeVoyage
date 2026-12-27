@@ -1,0 +1,34 @@
+{
+  "name": "Minne di Sant’Agata",
+  "kind": "sweet",
+  "order": 13,
+  "diet": "none",
+  "text": {
+    "en": "Small white domes of ricotta, chocolate and candied fruit under icing, topped with a cherry. Their shape recalls the martyrdom of Saint Agatha, the city’s patron saint.",
+    "de": "Kleine weiße Kuppeln aus Ricotta, Schokolade und kandierten Früchten unter Zuckerguss, mit einer Kirsche obendrauf. Die Form erinnert an das Martyrium der heiligen Agatha, der Schutzpatronin der Stadt.",
+    "es": "Pequeñas cúpulas blancas de ricotta, chocolate y fruta confitada bajo un glaseado, con una cereza encima. Su forma recuerda el martirio de santa Águeda, patrona de la ciudad."
+  },
+  "good": {
+    "en": [
+      "Made for the saint’s feast in early February, but now sold all year.",
+      "Very sweet: one is enough to share. Tradition says to eat them in pairs.",
+      "Many versions contain almond paste."
+    ],
+    "de": [
+      "Gebacken für das Fest der Heiligen Anfang Februar, inzwischen aber das ganze Jahr erhältlich.",
+      "Sehr süß: Eine reicht zum Teilen. Der Tradition nach isst man sie paarweise.",
+      "Viele Varianten enthalten Marzipan."
+    ],
+    "es": [
+      "Se hacen para la fiesta de la santa, a principios de febrero, pero ya se venden todo el año.",
+      "Muy dulces: una basta para compartir. La tradición dice que se comen de dos en dos.",
+      "Muchas versiones llevan pasta de almendra."
+    ]
+  },
+  "photo": {
+    "file": "minne.jpg",
+    "author": "Stefano Mortellaro",
+    "license": "CC BY 2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minnuzze_di_sant%27aita.jpg"
+  }
+}
